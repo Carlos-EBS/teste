@@ -1,0 +1,83 @@
+{
+  "projeto": "O Último Filho do Ferro",
+  "episodio": "01 - O Garoto Sem Brasão",
+  "duracao_total_segundos": 215.5,
+  "fonte_duracao": "duração real dos áudios de narração (WAV, 24 kHz, mono)",
+  "formato": {
+    "resolucao": "1080x1920",
+    "proporcao": "9:16 (vertical, Reels)",
+    "legendas": "sim, no terço central/inferior, longe das bordas, para não ficarem sob a interface do Reels",
+    "movimento_imagem": "zoom lento e leve deslocamento em cada cena",
+    "trilha": "épica, crescente ao longo do episódio",
+    "voz": "narrador grave e envolvente, terceira pessoa"
+  },
+  "estilo_visual": "medieval fantasy anime style, cinematic lighting, painterly background, muted earthy palette with warm golden accents, 9:16, vertical composition",
+  "personagem_kael": "Kael, 15-year-old boy, messy brown hair, worn patched tunic, thin build",
+  "cenas": [
+    {
+      "id": 1,
+      "titulo": "Um mundo de desigualdade",
+      "duracao_segundos": 37.6,
+      "imagem": "cena01.png",
+      "prompt_imagem": "Huge stone castle towering over a poor medieval village at sunrise, wooden houses, dirt roads, low mist, cinematic atmosphere, medieval fantasy anime style, cinematic lighting, painterly background, muted earthy palette with warm golden accents, 9:16, vertical composition",
+      "narracao": "Em um mundo onde a força determinava o destino dos homens, existia um reino dividido entre aqueles que nasceram para governar... e aqueles que nasceram para servir. Os nobres viviam em grandes castelos, vestiam armaduras reluzentes e carregavam espadas que representavam poder e honra. Já os pobres passavam a vida trabalhando para sobreviver. E, para alguém nascido na miséria, sonhar com algo maior era considerado uma tolice.",
+      "audio": "cena01.wav"
+    },
+    {
+      "id": 2,
+      "titulo": "O garoto sem brasão",
+      "duracao_segundos": 40.24,
+      "imagem": "cena02.png",
+      "prompt_imagem": "Kael, 15-year-old boy, messy brown hair, worn patched tunic, thin build, carrying firewood near a small wooden house, dreamy expression looking into the distance, medieval fantasy anime style, cinematic lighting, painterly background, muted earthy palette with warm golden accents, 9:16, vertical composition",
+      "narracao": "Em uma pequena vila, distante da capital, vivia um garoto chamado Kael. Aos quinze anos, ele não possuía terras, riquezas ou um sobrenome importante. Morava com sua mãe, uma simples lavadeira, em uma pequena casa de madeira. Seu pai havia desaparecido durante uma guerra, deixando para trás apenas algumas lembranças. Kael não tinha praticamente nada... Mas havia algo que ninguém poderia tirar dele: um sonho.",
+      "audio": "cena02.wav"
+    },
+    {
+      "id": 3,
+      "titulo": "O sonho impossível",
+      "duracao_segundos": 48.76,
+      "imagem": "cena03.png",
+      "prompt_imagem": "Royal knights in shining armor on horseback riding through a poor village street, Kael, 15-year-old boy, messy brown hair, worn patched tunic, thin build, standing in the foreground watching with wide eyes full of admiration, medieval fantasy anime style, cinematic lighting, painterly background, muted earthy palette with warm golden accents, 9:16, vertical composition",
+      "narracao": "Todos os dias, quando os cavaleiros reais atravessavam a vila, Kael parava tudo o que estava fazendo para observá-los. Suas armaduras brilhavam sob o sol. Seus cavalos eram imponentes. E suas espadas carregavam histórias de batalhas e conquistas. Para Kael, eles eram mais do que soldados. Eram a prova de que alguém poderia se tornar algo maior do que aquilo em que nasceu. Certo dia, enquanto observava os cavaleiros partirem, Kael declarou:",
+      "fala": {
+        "personagem": "KAEL",
+        "texto": "Um dia... eu também vou ser um cavaleiro!"
+      },
+      "narracao_final": "Mas sua declaração foi recebida com gargalhadas.",
+      "audio": "cena03.wav"
+    },
+    {
+      "id": 4,
+      "titulo": "A realidade",
+      "duracao_segundos": 41.16,
+      "imagem": "cena04.png",
+      "prompt_imagem": "Village boys laughing and pointing at Kael, 15-year-old boy, messy brown hair, worn patched tunic, thin build, who firmly grips a wooden sword, distant castle in the background, dramatic mood, medieval fantasy anime style, cinematic lighting, painterly background, muted earthy palette with warm golden accents, 9:16, vertical composition",
+      "narracao": "Os outros garotos da vila não acreditavam nele. Para eles, Kael não passava de um garoto pobre brincando de ser herói.",
+      "fala": {
+        "personagem": "GAROTO DA VILA",
+        "texto": "Cavaleiros nascem de famílias nobres! Você não passa de um mendigo com uma espada de madeira!"
+      },
+      "narracao_final": "Kael apertou sua pequena espada de madeira. Por alguns segundos, ficou em silêncio. Mas não respondeu às provocações. Apenas olhou novamente para o castelo distante. Ele sabia que não tinha nascido em uma família importante. Mas, em seu coração, acreditava que isso não precisava determinar seu futuro.",
+      "audio": "cena04.wav"
+    },
+    {
+      "id": "5A",
+      "titulo": "O destino bate à porta",
+      "duracao_segundos": 33.12,
+      "imagem": "cena05a.png",
+      "prompt_imagem": "Mysterious old medieval swordsman with scarred face, dark cloak and an ancient sword, standing in a village street at dusk, mysterious mood, medieval fantasy anime style, cinematic lighting, painterly background, muted earthy palette with warm golden accents, 9:16, vertical composition",
+      "narracao": "Kael ainda não sabia, mas sua vida estava prestes a mudar. Naquela mesma semana, um estranho chegaria à vila. Um homem velho, marcado por cicatrizes e carregando uma espada que parecia ter visto inúmeras guerras. Um homem que não era apenas um viajante... Mas alguém que já havia ocupado uma das posições mais importantes do reino. E que, por algum motivo, havia abandonado tudo.",
+      "audio": "cena05a.wav"
+    },
+    {
+      "id": "5B",
+      "titulo": "O gancho",
+      "duracao_segundos": 14.6,
+      "imagem": "cena05b.png",
+      "prompt_imagem": "Dramatic close-up of a scarred hand gripping the hilt of an ancient steel sword, dark blurred background, medieval fantasy anime style, cinematic lighting, painterly background, muted earthy palette with warm golden accents, 9:16, vertical composition",
+      "tom_voz": "mais grave",
+      "narracao": "Kael queria aprender a lutar para se tornar um cavaleiro. Mas e se o homem que poderia realizar seu sonho fosse justamente alguém que havia perdido a vontade de ser um?",
+      "audio": "cena05b.wav"
+    }
+  ]
+}
