@@ -11,10 +11,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ORIG = os.path.join(HERE, "audio", "ep01_audio_original.m4a")
 DEST = os.path.join(HERE, "audio", "ep01_audio.m4a")
 
-# 119.55 -> 120.85: tira o "PODE FALAR" que o narrador diz depois de "declarou:"
-# (a fala dele fica entre ~119.90 e ~120.65; o corte pega um pouco de silêncio dos dois lados,
-#  e sobra uma pausa de ~0,6 s antes da fala do Kael).
-CORTES = [(119.55, 120.85)]
+# Confirmado por transcrição (Whisper) do áudio original:
+# 37.80 -> 43.40: o início da cena 2 repete "Em um mundo onde a força determinava o destino dos
+#                 homens," (frase da abertura da cena 1) antes de "em uma pequena vila".
+# 118.55 -> 119.45: o narrador diz "pode falar" depois de "Kael declarou:".
+# Cada corte pega um pouco de silêncio dos dois lados e deixa ~0,6-1 s de pausa.
+CORTES = [(37.80, 43.40), (118.55, 119.45)]
 
 FADE = 0.02
 

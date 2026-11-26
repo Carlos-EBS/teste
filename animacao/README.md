@@ -51,6 +51,12 @@ python3 render.py                           # vídeo completo
 
 `audio/ep01_audio_original.m4a` é o áudio como veio do vídeo de referência. O
 `audio/ep01_audio.m4a` (usado no render) é gerado por `python3 cortar_audio.py`, que remove os
-trechos listados em `CORTES` (hoje: o "PODE FALAR" depois de "Kael declarou:", 1,30 s).
-Os tempos das legendas (`legendas.json`) e `SCENE_STARTS` já estão no tempo do áudio **cortado**;
-se mudar `CORTES`, ajuste esses tempos pela mesma duração.
+trechos listados em `CORTES`. Hoje são dois, achados por transcrição (Whisper):
+
+- 37,80–43,40 s: o início da cena 2 repetia "Em um mundo onde a força determinava o destino dos homens,";
+- 118,55–119,45 s: o "pode falar" depois de "Kael declarou:".
+
+Os tempos de `legendas.json` e `SCENE_STARTS` estão no tempo do áudio **cortado**. Se mudar `CORTES`,
+refaça os tempos: transcreva o áudio novo com horários por palavra (faster-whisper, modelo `small`,
+`language="pt"`, `word_timestamps=True`) e rode `python3 alinhar_legendas.py palavras.json`, que
+realinha as legendas (você ainda pode ajustar à mão depois).

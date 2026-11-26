@@ -2,318 +2,318 @@
  {
   "n": 0,
   "cena": 1,
-  "inicio": 0.15,
-  "fim": 4.88,
+  "inicio": 0.25,
+  "fim": 4.73,
   "texto": "Em um mundo onde a força determinava o destino dos homens,"
  },
  {
   "n": 1,
   "cena": 1,
-  "inicio": 4.88,
-  "fim": 10.61,
+  "inicio": 5.02,
+  "fim": 10.62,
   "texto": "existia um reino dividido entre aqueles que nasceram para governar..."
  },
  {
   "n": 2,
   "cena": 1,
-  "inicio": 10.61,
-  "fim": 14.35,
+  "inicio": 10.64,
+  "fim": 13.98,
   "texto": "e aqueles que nasceram para servir."
  },
  {
   "n": 3,
   "cena": 1,
-  "inicio": 14.35,
-  "fim": 17.9,
+  "inicio": 14.73,
+  "fim": 17.57,
   "texto": "Os nobres viviam em grandes castelos,"
  },
  {
   "n": 4,
   "cena": 1,
-  "inicio": 17.9,
-  "fim": 24.31,
+  "inicio": 17.65,
+  "fim": 24.06,
   "texto": "vestiam armaduras reluzentes e carregavam espadas que representavam poder e honra."
  },
  {
   "n": 5,
   "cena": 1,
-  "inicio": 24.31,
-  "fim": 29.25,
+  "inicio": 24.72,
+  "fim": 29.13,
   "texto": "Já os pobres passavam a vida trabalhando para sobreviver."
  },
  {
   "n": 6,
   "cena": 1,
-  "inicio": 29.25,
-  "fim": 32.35,
+  "inicio": 29.54,
+  "fim": 32.33,
   "texto": "E, para alguém nascido na miséria,"
  },
  {
   "n": 7,
   "cena": 1,
-  "inicio": 32.35,
-  "fim": 37.25,
+  "inicio": 32.57,
+  "fim": 37.42,
   "texto": "sonhar com algo maior era considerado uma tolice."
  },
  {
   "n": 8,
   "cena": 2,
-  "inicio": 38.0,
-  "fim": 43.45,
+  "inicio": 38.14,
+  "fim": 44.09,
   "texto": "Em uma pequena vila, distante da capital, vivia um garoto chamado Kael."
  },
  {
   "n": 9,
   "cena": 2,
-  "inicio": 43.45,
-  "fim": 51.77,
+  "inicio": 44.54,
+  "fim": 50.45,
   "texto": "Aos quinze anos, ele não possuía terras, riquezas ou um sobrenome importante."
  },
  {
   "n": 10,
   "cena": 2,
-  "inicio": 51.77,
-  "fim": 57.7,
+  "inicio": 50.83,
+  "fim": 56.17,
   "texto": "Morava com sua mãe, uma simples lavadeira, em uma pequena casa de madeira."
  },
  {
   "n": 11,
   "cena": 2,
-  "inicio": 57.7,
-  "fim": 61.87,
+  "inicio": 56.55,
+  "fim": 59.55,
   "texto": "Seu pai havia desaparecido durante uma guerra,"
  },
  {
   "n": 12,
   "cena": 2,
-  "inicio": 61.87,
-  "fim": 67.84,
+  "inicio": 59.73,
+  "fim": 63.74,
   "texto": "deixando para trás apenas algumas lembranças."
  },
  {
   "n": 13,
   "cena": 2,
-  "inicio": 67.84,
-  "fim": 72.65,
+  "inicio": 64.38,
+  "fim": 67.04,
   "texto": "Kael não tinha praticamente nada..."
  },
  {
   "n": 14,
   "cena": 2,
-  "inicio": 72.65,
-  "fim": 76.38,
+  "inicio": 67.19,
+  "fim": 70.47,
   "texto": "Mas havia algo que ninguém poderia tirar dele:"
  },
  {
   "n": 15,
   "cena": 2,
-  "inicio": 76.38,
-  "fim": 78.09,
+  "inicio": 71.23,
+  "fim": 72.59,
   "texto": "um sonho."
  },
  {
   "n": 16,
   "cena": 3,
-  "inicio": 78.94,
-  "fim": 84.49,
+  "inicio": 73.65,
+  "fim": 79.05,
   "texto": "Todos os dias, quando os cavaleiros reais atravessavam a vila,"
  },
  {
   "n": 17,
   "cena": 3,
-  "inicio": 84.49,
-  "fim": 89.81,
+  "inicio": 79.15,
+  "fim": 83.96,
   "texto": "Kael parava tudo o que estava fazendo para observá-los."
  },
  {
   "n": 18,
   "cena": 3,
-  "inicio": 89.81,
-  "fim": 93.11,
+  "inicio": 84.69,
+  "fim": 87.71,
   "texto": "Suas armaduras brilhavam sob o sol."
  },
  {
   "n": 19,
   "cena": 3,
-  "inicio": 93.11,
-  "fim": 96.25,
+  "inicio": 87.95,
+  "fim": 90.15,
   "texto": "Seus cavalos eram imponentes."
  },
  {
   "n": 20,
   "cena": 3,
-  "inicio": 96.25,
-  "fim": 101.63,
+  "inicio": 90.51,
+  "fim": 95.53,
   "texto": "E suas espadas carregavam histórias de batalhas e conquistas."
  },
  {
   "n": 21,
   "cena": 3,
-  "inicio": 101.63,
-  "fim": 105.64,
+  "inicio": 96.38,
+  "fim": 100.09,
   "texto": "Para Kael, eles eram mais do que soldados."
  },
  {
   "n": 22,
   "cena": 3,
-  "inicio": 105.64,
-  "fim": 112.37,
+  "inicio": 100.11,
+  "fim": 106.37,
   "texto": "Eram a prova de que alguém poderia se tornar algo maior do que aquilo em que nasceu."
  },
  {
   "n": 23,
   "cena": 3,
-  "inicio": 112.37,
-  "fim": 119.25,
+  "inicio": 107.22,
+  "fim": 113.06,
   "texto": "Certo dia, enquanto observava os cavaleiros partirem, Kael declarou:"
  },
  {
   "n": 24,
   "cena": 3,
-  "inicio": 119.8,
-  "fim": 122.0,
+  "inicio": 113.35,
+  "fim": 116.92,
   "texto": "Um dia... eu também vou ser um cavaleiro!",
   "falante": "KAEL"
  },
  {
   "n": 25,
   "cena": 3,
-  "inicio": 122.3,
-  "fim": 126.2,
+  "inicio": 117.05,
+  "fim": 120.93,
   "texto": "Mas sua declaração foi recebida com gargalhadas."
  },
  {
   "n": 26,
   "cena": 4,
-  "inicio": 127.05,
-  "fim": 131.14,
+  "inicio": 122.29,
+  "fim": 126.05,
   "texto": "Os outros garotos da vila não acreditavam nele."
  },
  {
   "n": 27,
   "cena": 4,
-  "inicio": 131.14,
-  "fim": 137.18,
+  "inicio": 126.32,
+  "fim": 131.73,
   "texto": "Para eles, Kael não passava de um garoto pobre brincando de ser herói."
  },
  {
   "n": 28,
   "cena": 4,
-  "inicio": 137.18,
-  "fim": 144.28,
+  "inicio": 132.62,
+  "fim": 138.77,
   "texto": "Cavaleiros nascem de famílias nobres! Você não passa de um mendigo com uma espada de madeira!",
   "falante": "GAROTO DA VILA"
  },
  {
   "n": 29,
   "cena": 4,
-  "inicio": 144.28,
-  "fim": 148.14,
+  "inicio": 139.63,
+  "fim": 142.86,
   "texto": "Kael apertou sua pequena espada de madeira."
  },
  {
   "n": 30,
   "cena": 4,
-  "inicio": 148.14,
-  "fim": 151.17,
+  "inicio": 143.27,
+  "fim": 145.89,
   "texto": "Por alguns segundos, ficou em silêncio."
  },
  {
   "n": 31,
   "cena": 4,
-  "inicio": 151.17,
-  "fim": 154.19,
+  "inicio": 146.31,
+  "fim": 148.87,
   "texto": "Mas não respondeu às provocações."
  },
  {
   "n": 32,
   "cena": 4,
-  "inicio": 154.19,
-  "fim": 157.9,
+  "inicio": 149.39,
+  "fim": 152.51,
   "texto": "Apenas olhou novamente para o castelo distante."
  },
  {
   "n": 33,
   "cena": 4,
-  "inicio": 157.9,
-  "fim": 161.91,
+  "inicio": 152.95,
+  "fim": 156.45,
   "texto": "Ele sabia que não tinha nascido em uma família importante."
  },
  {
   "n": 34,
   "cena": 4,
-  "inicio": 161.91,
-  "fim": 167.93,
+  "inicio": 157.07,
+  "fim": 162.87,
   "texto": "Mas, em seu coração, acreditava que isso não precisava determinar seu futuro."
  },
  {
   "n": 35,
   "cena": "5A",
-  "inicio": 168.78,
-  "fim": 174.39,
+  "inicio": 163.98,
+  "fim": 169.2,
   "texto": "Kael ainda não sabia, mas sua vida estava prestes a mudar."
  },
  {
   "n": 36,
   "cena": "5A",
-  "inicio": 174.39,
-  "fim": 178.93,
+  "inicio": 169.55,
+  "fim": 173.54,
   "texto": "Naquela mesma semana, um estranho chegaria à vila."
  },
  {
   "n": 37,
   "cena": "5A",
-  "inicio": 178.93,
-  "fim": 180.28,
+  "inicio": 174.24,
+  "fim": 175.53,
   "texto": "Um homem velho,"
  },
  {
   "n": 38,
   "cena": "5A",
-  "inicio": 180.28,
-  "fim": 187.37,
+  "inicio": 175.67,
+  "fim": 182.02,
   "texto": "marcado por cicatrizes e carregando uma espada que parecia ter visto inúmeras guerras."
  },
  {
   "n": 39,
   "cena": "5A",
-  "inicio": 187.37,
-  "fim": 190.51,
+  "inicio": 182.65,
+  "fim": 185.21,
   "texto": "Um homem que não era apenas um viajante..."
  },
  {
   "n": 40,
   "cena": "5A",
-  "inicio": 190.51,
-  "fim": 196.81,
+  "inicio": 185.58,
+  "fim": 191.52,
   "texto": "Mas alguém que já havia ocupado uma das posições mais importantes do reino."
  },
  {
   "n": 41,
   "cena": "5A",
-  "inicio": 196.81,
-  "fim": 201.6,
+  "inicio": 192.02,
+  "fim": 196.63,
   "texto": "E que, por algum motivo, havia abandonado tudo."
  },
  {
   "n": 42,
   "cena": "5B",
-  "inicio": 202.45,
-  "fim": 208.02,
+  "inicio": 197.79,
+  "fim": 202.71,
   "texto": "Kael queria aprender a lutar para se tornar um cavaleiro."
  },
  {
   "n": 43,
   "cena": "5B",
-  "inicio": 208.02,
-  "fim": 213.74,
+  "inicio": 203.27,
+  "fim": 209.55,
   "texto": "Mas e se o homem que poderia realizar seu sonho fosse justamente alguém que"
  },
  {
   "n": 44,
   "cena": "5B",
-  "inicio": 213.74,
-  "fim": 217.13,
+  "inicio": 209.57,
+  "fim": 212.01,
   "texto": "havia perdido a vontade de ser um?"
  }
 ]
