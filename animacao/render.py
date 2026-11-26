@@ -39,6 +39,7 @@ FONT_SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 SCENE_STARTS = [0.0, 37.95, 78.79, 128.2, 169.93, 203.6]
 
 OUT = (40, 28, 24, 255)    # cor do contorno "anime"
+SUBS_FILE = os.path.join(HERE, "legendas.json")   # tempos das legendas (editável)
 
 
 # --------------------------------------------------------------------------
@@ -1251,7 +1252,7 @@ def build_timeline(data, total, silences):
             near = [s for s in silences if abs(s - guess) < 1.4 and bounds[-1] + 0.8 < s < b - 0.8]
             bounds.append(min(near, key=lambda s: abs(s - guess)) if near else guess)
         bounds.append(b)
-        info = dict(start=s0, end=s1, id=c["id"], titulo=c["titulo"])
+        info = dict(start=s0, end=s1, id=c["id"], titulo=c["titulo"], first=len(subs))
         for k, (txt, who) in enumerate(segs):
             subs.append((bounds[k], bounds[k + 1], txt, who))
             if who:
@@ -1259,8 +1260,44 @@ def build_timeline(data, total, silences):
                 info["after_fala"] = bounds[k + 1] - s0
         if "fala" in c:
             info["last_seg"] = bounds[-2] - s0
+        info["count"] = len(subs) - info["first"]
         scenes.append(info)
     return scenes, subs
+
+
+def export_subs(info, subs, path):
+    """Grava os tempos atuais num JSON fácil de editar à mão."""
+    rows = []
+    for n, (t0, t1, txt, who) in enumerate(subs):
+        cena = next(i["id"] for i in info if i["first"] <= n < i["first"] + i["count"])
+        row = {"n": n, "cena": cena, "inicio": round(t0, 2), "fim": round(t1, 2), "texto": txt}
+        if who:
+            row["falante"] = who
+        rows.append(row)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(rows, fh, ensure_ascii=False, indent=1)
+
+
+def apply_subs_file(info, subs, path):
+    """Se existir legendas.json, usa os tempos dele (e recalcula o que depende das falas)."""
+    if not os.path.exists(path):
+        return subs
+    with open(path, encoding="utf-8") as fh:
+        rows = json.load(fh)
+    if len(rows) != len(subs):
+        print(f"AVISO: {path} tem {len(rows)} legendas e o roteiro gera {len(subs)}; "
+              "ignorando o arquivo. Apague-o e rode com --gerar-legendas.")
+        return subs
+    new = [(r["inicio"], r["fim"], r["texto"], r.get("falante")) for r in rows]
+    for i in info:
+        s0 = i["start"]
+        mine = range(i["first"], i["first"] + i["count"])
+        for n in mine:
+            if new[n][3]:
+                i["fala"] = (new[n][0] - s0, new[n][1] - s0)
+                i["after_fala"] = new[n][1] - s0
+                i["last_seg"] = new[mine[-1]][0] - s0
+    return new
 
 
 class SubtitleRenderer:
@@ -1358,6 +1395,7 @@ class Episode:
     def __init__(self, data, total, silences):
         self.data, self.total = data, total
         self.info, self.subs = build_timeline(data, total, silences)
+        self.subs = apply_subs_file(self.info, self.subs, SUBS_FILE)
         self.objs = {}
         self.subr = SubtitleRenderer()
 
@@ -1432,6 +1470,8 @@ def main():
     ap.add_argument("--start", type=float, default=0)
     ap.add_argument("--end", type=float)
     ap.add_argument("--jobs", type=int, default=os.cpu_count())
+    ap.add_argument("--gerar-legendas", action="store_true",
+                    help="grava legendas.json com os tempos automáticos e sai")
     args = ap.parse_args()
 
     with open(args.roteiro, encoding="utf-8") as fh:
@@ -1439,6 +1479,12 @@ def main():
     total = audio_duration(args.audio)
     silences = detect_silences(args.audio)
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
+
+    if args.gerar_legendas:
+        info, subs = build_timeline(data, total, silences)
+        export_subs(info, subs, SUBS_FILE)
+        print("Gravado:", SUBS_FILE)
+        return
 
     if args.preview:
         ep = Episode(data, total, silences)

@@ -28,3 +28,21 @@ python3 render.py --start 78 --end 128   # só um trecho
 - O tempo das legendas é distribuído pelo tamanho do texto e ajustado às pausas detectadas no áudio.
 - Áudio (narração + trilha) em `audio/ep01_audio.m4a`, extraído do vídeo de referência.
   Os inícios de cena ficam em `SCENE_STARTS`, no topo de `render.py`.
+
+## Ajustando as legendas à mão
+
+Os tempos das legendas ficam em `legendas.json` (`inicio` e `fim`, em segundos, contados
+desde o começo do vídeo). Edite o arquivo e rode o render de novo — ele lê esse arquivo
+automaticamente.
+
+```bash
+python3 render.py --gerar-legendas          # recria legendas.json com os tempos automáticos
+python3 render.py --preview 45 46.5 120     # confere quadros nos segundos escolhidos
+python3 render.py --start 40 --end 80 --out saida/teste.mp4   # renderiza só um trecho
+python3 render.py                           # vídeo completo
+```
+
+- Não mude a quantidade de itens (nem a ordem); mude só `inicio`/`fim` e, se quiser, o `texto`.
+- Itens com `falante` são as falas: a cena 3 e a cena 4 usam o tempo delas para o close e a
+  risada, então ajustar esses itens também ajusta esses efeitos.
+- O início de cada cena (troca de imagem) está em `SCENE_STARTS`, no topo de `render.py`.
