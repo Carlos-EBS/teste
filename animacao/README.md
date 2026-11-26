@@ -46,3 +46,11 @@ python3 render.py                           # vídeo completo
 - Itens com `falante` são as falas: a cena 3 e a cena 4 usam o tempo delas para o close e a
   risada, então ajustar esses itens também ajusta esses efeitos.
 - O início de cada cena (troca de imagem) está em `SCENE_STARTS`, no topo de `render.py`.
+
+## Cortando trechos ruins do áudio
+
+`audio/ep01_audio_original.m4a` é o áudio como veio do vídeo de referência. O
+`audio/ep01_audio.m4a` (usado no render) é gerado por `python3 cortar_audio.py`, que remove os
+trechos listados em `CORTES` (hoje: o "PODE FALAR" depois de "Kael declarou:", 1,30 s).
+Os tempos das legendas (`legendas.json`) e `SCENE_STARTS` já estão no tempo do áudio **cortado**;
+se mudar `CORTES`, ajuste esses tempos pela mesma duração.

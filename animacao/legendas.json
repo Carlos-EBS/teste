@@ -58,7 +58,7 @@
  {
   "n": 8,
   "cena": 2,
-  "inicio": 38.1,
+  "inicio": 38.0,
   "fim": 43.45,
   "texto": "Em uma pequena vila, distante da capital, vivia um garoto chamado Kael."
  },
@@ -164,156 +164,156 @@
   "n": 23,
   "cena": 3,
   "inicio": 112.37,
-  "fim": 118.56,
+  "fim": 119.25,
   "texto": "Certo dia, enquanto observava os cavaleiros partirem, Kael declarou:"
  },
  {
   "n": 24,
   "cena": 3,
-  "inicio": 118.56,
-  "fim": 123.37,
+  "inicio": 119.8,
+  "fim": 122.0,
   "texto": "Um dia... eu também vou ser um cavaleiro!",
   "falante": "KAEL"
  },
  {
   "n": 25,
   "cena": 3,
-  "inicio": 123.37,
-  "fim": 127.5,
+  "inicio": 122.3,
+  "fim": 126.2,
   "texto": "Mas sua declaração foi recebida com gargalhadas."
  },
  {
   "n": 26,
   "cena": 4,
-  "inicio": 128.35,
-  "fim": 132.44,
+  "inicio": 127.05,
+  "fim": 131.14,
   "texto": "Os outros garotos da vila não acreditavam nele."
  },
  {
   "n": 27,
   "cena": 4,
-  "inicio": 132.44,
-  "fim": 138.48,
+  "inicio": 131.14,
+  "fim": 137.18,
   "texto": "Para eles, Kael não passava de um garoto pobre brincando de ser herói."
  },
  {
   "n": 28,
   "cena": 4,
-  "inicio": 138.48,
-  "fim": 145.58,
+  "inicio": 137.18,
+  "fim": 144.28,
   "texto": "Cavaleiros nascem de famílias nobres! Você não passa de um mendigo com uma espada de madeira!",
   "falante": "GAROTO DA VILA"
  },
  {
   "n": 29,
   "cena": 4,
-  "inicio": 145.58,
-  "fim": 149.44,
+  "inicio": 144.28,
+  "fim": 148.14,
   "texto": "Kael apertou sua pequena espada de madeira."
  },
  {
   "n": 30,
   "cena": 4,
-  "inicio": 149.44,
-  "fim": 152.47,
+  "inicio": 148.14,
+  "fim": 151.17,
   "texto": "Por alguns segundos, ficou em silêncio."
  },
  {
   "n": 31,
   "cena": 4,
-  "inicio": 152.47,
-  "fim": 155.49,
+  "inicio": 151.17,
+  "fim": 154.19,
   "texto": "Mas não respondeu às provocações."
  },
  {
   "n": 32,
   "cena": 4,
-  "inicio": 155.49,
-  "fim": 159.2,
+  "inicio": 154.19,
+  "fim": 157.9,
   "texto": "Apenas olhou novamente para o castelo distante."
  },
  {
   "n": 33,
   "cena": 4,
-  "inicio": 159.2,
-  "fim": 163.21,
+  "inicio": 157.9,
+  "fim": 161.91,
   "texto": "Ele sabia que não tinha nascido em uma família importante."
  },
  {
   "n": 34,
   "cena": 4,
-  "inicio": 163.21,
-  "fim": 169.23,
+  "inicio": 161.91,
+  "fim": 167.93,
   "texto": "Mas, em seu coração, acreditava que isso não precisava determinar seu futuro."
  },
  {
   "n": 35,
   "cena": "5A",
-  "inicio": 170.08,
-  "fim": 175.69,
+  "inicio": 168.78,
+  "fim": 174.39,
   "texto": "Kael ainda não sabia, mas sua vida estava prestes a mudar."
  },
  {
   "n": 36,
   "cena": "5A",
-  "inicio": 175.69,
-  "fim": 180.23,
+  "inicio": 174.39,
+  "fim": 178.93,
   "texto": "Naquela mesma semana, um estranho chegaria à vila."
  },
  {
   "n": 37,
   "cena": "5A",
-  "inicio": 180.23,
-  "fim": 181.58,
+  "inicio": 178.93,
+  "fim": 180.28,
   "texto": "Um homem velho,"
  },
  {
   "n": 38,
   "cena": "5A",
-  "inicio": 181.58,
-  "fim": 188.67,
+  "inicio": 180.28,
+  "fim": 187.37,
   "texto": "marcado por cicatrizes e carregando uma espada que parecia ter visto inúmeras guerras."
  },
  {
   "n": 39,
   "cena": "5A",
-  "inicio": 188.67,
-  "fim": 191.81,
+  "inicio": 187.37,
+  "fim": 190.51,
   "texto": "Um homem que não era apenas um viajante..."
  },
  {
   "n": 40,
   "cena": "5A",
-  "inicio": 191.81,
-  "fim": 198.11,
+  "inicio": 190.51,
+  "fim": 196.81,
   "texto": "Mas alguém que já havia ocupado uma das posições mais importantes do reino."
  },
  {
   "n": 41,
   "cena": "5A",
-  "inicio": 198.11,
-  "fim": 202.9,
+  "inicio": 196.81,
+  "fim": 201.6,
   "texto": "E que, por algum motivo, havia abandonado tudo."
  },
  {
   "n": 42,
   "cena": "5B",
-  "inicio": 203.75,
-  "fim": 209.32,
+  "inicio": 202.45,
+  "fim": 208.02,
   "texto": "Kael queria aprender a lutar para se tornar um cavaleiro."
  },
  {
   "n": 43,
   "cena": "5B",
-  "inicio": 209.32,
-  "fim": 215.04,
+  "inicio": 208.02,
+  "fim": 213.74,
   "texto": "Mas e se o homem que poderia realizar seu sonho fosse justamente alguém que"
  },
  {
   "n": 44,
   "cena": "5B",
-  "inicio": 215.04,
-  "fim": 218.43,
+  "inicio": 213.74,
+  "fim": 217.13,
   "texto": "havia perdido a vontade de ser um?"
  }
 ]

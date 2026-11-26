@@ -34,9 +34,9 @@ XFADE = 0.6                # duração da transição entre cenas (s)
 FONT_SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 
-# Início de cada cena no áudio de referência (medido por detecção de corte de
-# cena/silêncio no ep01_completo.mp4). Se usar outro áudio, ajuste aqui.
-SCENE_STARTS = [0.0, 37.95, 78.79, 128.2, 169.93, 203.6]
+# Início de cada cena no áudio (medido no ep01_completo.mp4 e deslocado -1.30 s depois do
+# corte do "PODE FALAR", veja cortar_audio.py). Se usar outro áudio, ajuste aqui.
+SCENE_STARTS = [0.0, 37.95, 78.79, 126.9, 168.63, 202.3]
 
 OUT = (40, 28, 24, 255)    # cor do contorno "anime"
 SUBS_FILE = os.path.join(HERE, "legendas.json")   # tempos das legendas (editável)
